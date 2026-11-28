@@ -1,223 +1,158 @@
 
-# Masahati | Commercial Space Rental Platform
+# Masahati | مساحتي
 
-### Responsive Arabic Web Platform
+### Commercial Space Discovery & Rental Platform
 
-**HTML5 | CSS3 | JavaScript | RTL Design | Responsive Web Development**
+**Arabic RTL Web Application | HTML5 · CSS3 · JavaScript · Responsive Design**
 
-Masahati (مساحتي) is a web platform designed to help users discover, explore, and request commercial spaces for rent through a modern and user-friendly Arabic interface.
+Masahati (مساحتي) is an Arabic-first web platform designed to help people discover commercial spaces and submit rental inquiries, while offering property owners dedicated interfaces to organize their listings and review incoming requests.
 
-The project focuses on creating an intuitive rental experience, combining property listings, search and filtering, property details, favorites, rental request interfaces, and owner management screens.
+The project showcases a responsive, right-to-left user experience for commercial shops, offices, showrooms, restaurants, and other business spaces.
 
 **Developed by Omar Allozi.**
 
 ---
 
-## Live Demo
+## ✨ Key Features
 
-[Explore Masahati](https://alshawq.github.io/masahati-platform/index.html?page=home)
+### 🏢 Space Discovery
+- Homepage featuring available commercial spaces and business categories.
+- Property listing cards with photos, locations, areas, and monthly rental prices.
+- Search and filtering interfaces for property type, location, price, and area.
+- Dedicated property detail pages with photo galleries, amenities, and location maps.
+- Favorite controls for saving interesting listings in the interface.
 
-## Key Features
+### 📝 Rental Inquiry Experience
+- A structured rental request form for prospective tenants.
+- Inputs for contact details, preferred start date, rental duration, and business activity.
+- Additional notes and a review-oriented, step-by-step form layout.
 
-### Property Listings
-- Browse commercial spaces available for rent
-- Explore property information and details
-- View organized listing cards
-- Navigate between listing and detail pages
+### 👤 Property Owner Experience
+- Owner dashboard with listing, viewing, and request summaries.
+- Property management table with status, location, area, and rental price.
+- Multi-step form for adding a commercial space, including photos and location details.
+- Interfaces for tracking incoming rental requests.
 
-### Search & Filtering
-- Search for available commercial spaces
-- Filter listings using available criteria
-- Browse properties through an organized interface
-- Improve property discovery and navigation
+### 💎 Subscription Plans
+- Subscription comparison interface for property owners.
+- Plan cards outlining listing allowances and featured benefits.
+- FAQ section explaining the available plans.
 
-### Property Details
-- Dedicated property information pages
-- Display rental details
-- Present property features and descriptions
-- Provide a clear user experience
+### 🌐 Interface & Accessibility
+- Arabic right-to-left (RTL) layout across public and owner-facing pages.
+- Responsive design intended for different screen sizes.
+- Clear navigation, reusable cards, and structured forms.
+- Sign-in screens for tenants and property owners.
 
-### Favorites
-- Interactive favorite controls
-- Save selected properties in the interface
-- Access preferred listings more easily
+---
 
-### Rental Requests
-- Rental request interface
-- Organized request forms
-- Interactive user workflows
-- Clear navigation between property and request screens
+## 🛠️ Technology Stack
+
+| Area | Technologies |
+| --- | --- |
+| Markup | HTML5 |
+| Styling | CSS3 |
+| Interactions | JavaScript |
+| Interface | Arabic RTL, Responsive Web Design |
+| Source Control | Git, GitHub |
+
+---
+
+## 📸 Screenshots
+
+### Homepage
+
+Explore the platform, search for spaces, and browse featured listings.
+
+![Masahati Homepage](screenshots/03-homepage-public.png)
+
+### Available Spaces & Filters
+
+Browse commercial spaces and refine results by area, type, price, or location.
+
+![Available Spaces](screenshots/04-spaces-listing-page.png)
+
+### Space Details
+
+View a property gallery, specifications, location, and rental inquiry form.
+
+![Space Details](screenshots/09-space-details-page.png)
+
+<details>
+<summary><strong>📷 View more Masahati screenshots (6)</strong></summary>
+
+### Rental Request Form
+![Rental Request Form](screenshots/02-rent-request-form.png)
 
 ### Owner Dashboard
-- Property management interface screens
-- Organized administrative layout
-- Property-related management views
+![Owner Dashboard](screenshots/05-owner-dashboard.png)
 
-### Arabic RTL Interface
-- Right-to-left layout
-- Arabic-friendly navigation
-- Clear typography and organized components
-- User-friendly interaction patterns
+### Manage Spaces
+![Manage Spaces](screenshots/08-manage-spaces-dashboard.png)
 
-### Responsive Design
-- Mobile-friendly interface
-- Responsive layouts for desktop and tablet
-- Flexible navigation elements
-- Consistent visual experience across screen sizes
+### Add New Space
+![Add New Space](screenshots/06-add-new-space-form.png)
 
----
+### Subscription Plans
+![Subscription Plans](screenshots/01-subscriptions-page.png)
 
-## Technology Stack
+### Sign-In Page
+![Sign-In Page](screenshots/07-login-page.png)
 
-| Category | Technologies |
-|----------|--------------|
-| Structure | HTML5 |
-| Styling | CSS3 |
-| Interactivity | JavaScript |
-| Data Handling | Browser Local Storage |
-| Interface | Arabic RTL |
-| Design | Responsive Web Design |
-| Version Control | Git & GitHub |
-| Deployment | GitHub Pages |
+</details>
 
 ---
 
-## Platform Structure
+## 🔄 User Journeys
 
-Masahati organizes the rental experience around several key areas.
+**For tenants**
 
 ```text
-              MASAHATI
-                  |
-        +---------+---------+
-        |                   |
-        v                   v
-   User Interface      Owner Interface
-        |                   |
-        v                   v
-  Property Listings    Owner Dashboard
-        |
-        +-- Search & Filters
-        |
-        +-- Property Details
-        |
-        +-- Favorites
-        |
-        +-- Rental Requests
+Homepage → Search Spaces → View Space Details → Submit Rental Inquiry
 ```
 
-The project emphasizes interactive frontend functionality and Arabic user experience.
+**For owners**
+
+```text
+Owner Dashboard → Manage Listings → Add / Edit Space → Review Incoming Requests
+```
 
 ---
 
-## Getting Started
+## 💻 Run Locally
 
 ### Requirements
-
-- Modern web browser
+- A modern web browser
 - Git (optional)
-- Visual Studio Code or another code editor
+- A local development server (recommended, e.g. VS Code Live Server)
 
-### 1. Clone the Repository
+### Clone the repository
 
 ```bash
 git clone https://github.com/alshawq/masahati-platform.git
 cd masahati-platform
 ```
 
-### 2. Run the Application
-
-Open the `index.html` file in a web browser.
-
-Alternatively, use a local development server such as VS Code Live Server.
-
-### 3. Explore the Platform
-
-Navigate through the available application pages to explore:
-
-- Property listings
-- Search and filtering
-- Property details
-- Favorites
-- Rental request interfaces
-- Owner dashboard screens
+Open `index.html` in your browser. If browser security rules or JavaScript modules prevent certain pages from working from a local file, run the project with a local web server instead.
 
 ---
 
-## User Experience
+## 🎯 Project Scope
 
-Masahati focuses on making commercial property discovery simple and accessible.
+**Completed frontend portfolio project.**
 
-### Design Principles
-
-- Clean and organized interface
-- Arabic-first user experience
-- Responsive layout
-- Clear navigation
-- Reusable UI components
-- Practical user workflows
+Masahati demonstrates the interface design and user workflows of a commercial space rental platform. The screenshots show representative UI states and example listing data. Backend authentication, live payment processing, and production rental transactions are **not implied** by these interface screenshots.
 
 ---
 
-## Screenshots
+## 👨‍💻 Developer
 
-Application screenshots can be added to demonstrate the completed interface.
+**Omar Allozi**  
+Full-Stack Developer · Amman, Jordan
 
-Suggested screenshots:
-
-1. Homepage
-2. Property Listings
-3. Search and Filtering
-4. Property Details
-5. Rental Request Interface
-6. Owner Dashboard
+- [GitHub](https://github.com/alshawq)
+- [LinkedIn](https://www.linkedin.com/in/omar-allozi-612b69451)
 
 ---
 
-## Project Scope
-
-Masahati is a completed interactive frontend web project.
-
-It demonstrates property discovery, user interface workflows, responsive design, and Arabic RTL implementation.
-
-The public project documentation focuses on frontend features. Production payment processing, real-time availability, and external booking services are not claimed unless separately implemented and documented.
-
----
-
-## Project Objectives
-
-- Simplify commercial property discovery
-- Improve the rental browsing experience
-- Provide Arabic-friendly interfaces
-- Demonstrate frontend development skills
-- Build reusable and responsive web components
-- Create organized rental management screens
-
----
-
-## Project Status
-
-**Completed — Frontend Web Application**
-
-The interactive web interface has been developed and published as a portfolio project.
-
----
-
-## Developer
-
-**Omar Allozi**
-
-Full-Stack Developer  
-Amman, Jordan
-
-### Connect With Me
-
-**GitHub:**  
-https://github.com/alshawq
-
-**LinkedIn:**  
-https://www.linkedin.com/in/omar-allozi-612b69451
-
----
-
-**Designed & Developed by Omar Allozi**
+**Designed & developed by Omar Allozi.**
